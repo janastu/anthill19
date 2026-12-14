@@ -4,7 +4,7 @@ title: Getting to Anthillhacks
 permalink: /travel/
 ---
 
-There are regular buses - every 10 to 20 minutes - from Bangalore to Tumkur. "Nonstop / Flyover" buses take 1.30 hrs.
+There are regular buses - every 10 to 20 minutes - from Bangalore to Tumkur. "Nonstop / Flyover" buses take about 1.30 to 2 hrs.
 
 There are government and private buses from Tumkur to Durgadahalli (Iruway Farm) at certain times during weekdays (no private buses on Sunday). The private and government bus stands are located across the street from each other. In general, the private buses follow the schedule more reliably. Government buses may be late or early, so be prepared for that.
 

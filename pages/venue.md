@@ -36,9 +36,6 @@ The New Building
 It gets cold at night, often below 15 degrees Celsius. There are no delivery apps like Blinkit. A few small shops have basic and limited groceries. The nearest ATMs and medical stores are 6-7 km away.
 
 
-links
-
-
 
 
 ### Main Locations of Anthilhacks sessions

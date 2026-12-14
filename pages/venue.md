@@ -18,9 +18,6 @@ The event will be distributed among Iruway Farm and the nearby villages – Hale
 ![Approaching](/assets/images/approaching.jpeg)
 Approaching Iruway Farm
 
-![Approaching](/assets/images/approaching.jpeg)
-Approaching Iruway Farm
-
 ![Gazebo](/assets/images/gazebo.jpeg)
 The Gazebo -- A space for gatherings, presentations and community events 
 

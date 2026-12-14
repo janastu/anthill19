@@ -30,6 +30,3 @@ Ask the bus conductor to let you off at ***Halekote*** (one stop before Durgadah
 
 Directions to IruWay [http://j.mp/antz-farm](http://j.mp/antz-farm)
 
-Driving directions can be found with destination: Devarayanadurga
-
-**Travel details will be updated to include air travel, etc.**

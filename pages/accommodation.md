@@ -18,3 +18,4 @@ Write to us of your specific needs.
 + Medicines and toileteries
 + Chargers
 + Cash (a few shops accept UPI, but your mobile service provider may not have connectivity in the area)
++ A water bottle

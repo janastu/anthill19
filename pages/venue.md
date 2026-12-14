@@ -5,7 +5,7 @@ permalink: /where/
 ---
 The main location of the event is Iruway Farm (also called Janastu Basecamp) – especially for accommodation, coordination, registrations, facilities, main sessions spaces, food, etc. 
 
-Iruway Farms is about 75 KM NW of Bangalore and 15KM East of Tumkur, India. It is situated at the foothills of Devarayanadurga. The valley has lots of forest and trekking areas with majestic rocks and at the edge of a reserve forest. On one side of Iruway Farm are hills and forest, and on the other side are farms and agricultural land. 
+Iruway Farm is about 75 KM NW of Bangalore and 15KM East of Tumkur, India. It is situated at the foothills of Devarayanadurga. The valley has lots of forest and trekking areas with majestic rocks and at the edge of a reserve forest. On one side of Iruway Farm are hills and forest, and on the other side are farms and agricultural land. 
 
 [See locations area on OSM](https://www.openstreetmap.org/#map=16/13.3781/77.2024&layers=N)
 

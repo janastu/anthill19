@@ -33,9 +33,7 @@ The New Building
 
 
 ### Good to Know
-It gets cold at night, often below 15 degrees Celsius. There are no delivery apps like Blinkit. A few small shops have basic and limited groceries. The nearest ATMs and medical stores are 6-7 km away.
-
-
+It gets cold at night, often below 15 degrees Celsius. There are no delivery apps like Blinkit. A few small shops have basic and limited groceries. Mobile connectivity is limited (unless you have BSNL), but Iruway Farm and some points in the villages are served by COWMesh. The nearest ATMs and medical stores are 6-7 km away.
 
 
 ### Main Locations of Anthilhacks sessions

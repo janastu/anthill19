@@ -6,7 +6,7 @@ permalink: /travel/
 
 There are regular buses - every 10 to 20 minutes - from Bangalore to Tumkur. "Nonstop / Flyover" buses take about 1.30 to 2 hrs.
 
-There are government and private buses from Tumkur to Durgadahalli (Iruway Farm) at certain times during weekdays (no private buses on Sunday). The private and government bus stands are located across the street from each other. In general, the private buses follow the schedule more reliably. Government buses may be late or early, so be prepared for that.
+There are government and private buses from Tumkur to Durgadahalli (Iruway Farm) (no private buses on Sundays). The private and government bus stands in Tumkur are located across the street from each other. In general, the private buses follow the schedule reliably. Government buses may be late or early, so be prepared for that.
 
 **Buses Times From Tumkur To Durgadahalli**
 

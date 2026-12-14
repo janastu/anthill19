@@ -3,35 +3,49 @@ layout: page
 title: Venue
 permalink: /where/
 ---
-Until the event starts, the main location of activity is Janastu Basecamp ie., iruway Ola/Campus (previously "antz farm") - especially for coordination, registrations, facilities, main hacker and sessions spaces and default go to for food, etc. The event itself will be distributed in the COWMesh connected areas in the valley. One self-contained location will be around Yatrinivas on Devarayanadurga, one coordinating location will be at iruWay campus and the event is open to other locations in the valley. See [blog.janastu.org](https://blog.janastu.org/anthillhacks-22-23/) for a peek at the last year event.
+The main location of the event is Iruway Farm (also called Janastu Basecamp) – especially for accommodation, coordination, registrations, facilities, main sessions spaces, food, etc. 
 
-iruway farms is about 75 KM NW of Bangalore and 15KM East of Tumkur, India. 
+Iruway Farms is about 75 KM NW of Bangalore and 15KM East of Tumkur, India. It is situated at the foothills of Devarayanadurga. The valley has lots of forest and trekking areas with majestic rocks and at the edge of a reserve forest. On one side of Iruway Farm are hills and forest, and on the other side are farms and agricultural land. 
 
 [See locations area on OSM](https://www.openstreetmap.org/#map=16/13.3781/77.2024&layers=N)
 
-[See Coordinating location iruWay on Google Maps](https://goo.gl/maps/CWkXd6UGyJaC2PLBA) 
+[See Coordinating location IruWay on Google Maps](https://goo.gl/maps/CWkXd6UGyJaC2PLBA) 
 
-The farm is situated in the foothills of Devarayanadurga, a living fort town from the Vijayanagara Empire period and is picturesque where these hills become a part of the 360 degree hills range, the valley now has 4 villages and lots of forest and trekking areas with majestic rocks.
+The event will be distributed among Iruway Farm and the nearby villages – Halekote, Durgadahalli and Thimmanayakanahalli – with whose communities we work (the 'COWMesh area').
 
-![Pic of Anteras](/assets/images/anteras2015v1.jpeg)
-There is a Yatri Nivas - a travellers lodge and other smaller "guest houses" built by the devotees of the temple on the hill. Anterras is agricultural stepped terraces that was owned and used by a buffalo herder for grazing, where we pitch our tents.
-We will set up a kitchen in this area too.
-Some of the Anthillhacks sessions and activities will be at the iruWay farm at the west side foothills of Devarayanadurga. This is reachable by a 30 min trek from the hill or a 4 km ride by road.
+### Some Photos of places in Iruway Farm
+
+![Approaching](/assets/images/approaching.jpeg)
+Approaching Iruway Farm
+
+![Approaching](/assets/images/approaching.jpeg)
+Approaching Iruway Farm
+
+![Gazebo](/assets/images/gazebo.jpeg)
+The Gazebo -- A space for gatherings, presentations and community events 
+
+![Kitchen](/assets/images/CommunityKitchen.jpeg)
+The Community Kitchen
+
+![Jaaga and platform](/assets/images/platformandJaaga.jpeg)
+The red platform and (behind it) the Jaaga structure
+
+![New Building](/assets/images/newbuilding.jpeg)
+The New Building
+
+
+
+### Good to Know
+It gets cold at night, often below 15 degrees Celsius. There are no delivery apps like Blinkit. A few small shops have basic and limited groceries. The nearest ATMs and medical stores are 6-7 km away.
 
 
 links
 
-<!--Anteras [Open Street Map](https://www.openstreetmap.org/?mlat=13.37143&mlon=77.20556#map=14/13.3742/77.1984)-->
-
-Devarayanadurga images [Google results](https://www.google.com/search?q=devarayanadurga&tbm=isch)
-
-iruWay farm and rural tech reseach lab [iruway.janastu.org](http://iruway.janastu.org)
 
 
-### Physical Locations within the COWmesh area
-1. Anterras by Yatrinivas, Devarayanadurga/ddhills
-2. [Iruway](https://iruway.janastu.org), Halekote
-3. [CrafterSpace](https://crafts.janastu.org), Halekote/Durgadahalli
-4. Near Village Well, Durgadahalli
-5. Tamarind Grove, Thimmanayakanahalli
-Distributed sessions, each location will have tents with a large screen, camera and [AsPi devices](https://blog.janastu.org). People can attend sessions live at their location or by choosing a remote channel.
+
+### Main Locations of Anthilhacks sessions
+1. [Iruway](https://iruway.janastu.org), Halekote
+2. [CrafterSpace](https://crafts.janastu.org), Halekote/Durgadahalli
+3. Near Village Well, Durgadahalli
+4. Tamarind Grove, Thimmanayakanahalli

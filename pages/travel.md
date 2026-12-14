@@ -11,10 +11,10 @@ There are government and private buses from Tumkur to Durgadahalli (Iruway Farm)
 **Buses Times From Tumkur To Durgadahalli**
 
 
-***Private Bus Stand*** - 7:30 am, 3:30 pm, 6 pm
+*Private Bus Stand* - 7:30 am, 3:30 pm, 6 pm
 
 
-***Government Bus Stand*** 9:15 am 
+*Government Bus Stand* 9:15 am 
 
 
 Ask the bus conductor to let you off at ***Halekote*** (one stop before Durgadahalli village)
@@ -22,10 +22,10 @@ Ask the bus conductor to let you off at ***Halekote*** (one stop before Durgadah
 
 **Buses Times From Durgadahalli to Tumkur**
 
-***Private Buses*** - 7:00 am, 8:00 am, 9 am, 1:30 pm, 4:30 pm.
+*Private Buses* - 7:00 am, 8:00 am, 9 am, 1:30 pm, 4:30 pm.
 
 
-***Government Buses*** 10:30 am, 5 pm.
+*Government Buses* 10:30 am, 5 pm.
 
 
 Directions to IruWay [http://j.mp/antz-farm](http://j.mp/antz-farm)

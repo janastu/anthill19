@@ -7,8 +7,12 @@ permalink: /travel/
 ### Drive 
 
 
-Directions to IruWay [http://j.mp/antz-farm](http://j.mp/antz-farm) <br/>
-[Locations area on Open Street Map](https://www.openstreetmap.org/#map=16/13.3781/77.2024&layers=N)<br/>
+Directions to IruWay [http://j.mp/antz-farm](http://j.mp/antz-farm) 
+
+
+[Locations area on Open Street Map](https://www.openstreetmap.org/#map=16/13.3781/77.2024&layers=N)
+
+
 [IruWay Farm on Google Maps](https://goo.gl/maps/CWkXd6UGyJaC2PLBA) 
 
 
@@ -25,7 +29,7 @@ There are almost no private buses on Sundays (government bus schedules may vary 
 
 **Tumkur To Durgadahalli Weekday Bus Schedule** <br/>
 [*Private Bus Stand*](https://maps.app.goo.gl/3iy8Xq4Fy35wevNbA): 7:30 am, 3:30 pm, 7:00 pm, 8:00 pm.<br/>
-*Government Bus Stand*(towards the back end of top floor): 9:15 am, 3:15 pm. <br/>
+[*Government Bus Stand*](https://maps.app.goo.gl/MZfRfethXpobekQY7) (towards the back end of top floor): 9:15 am, 3:15 pm. <br/>
 Ask the conductor to let you off at ***Halekote*** (one stop before Durgadahalli village)
 
 

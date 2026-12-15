@@ -15,18 +15,18 @@ Directions to IruWay [http://j.mp/antz-farm](http://j.mp/antz-farm) <br/>
 
 ### Bus
 
-**Bangalore To Tumkur**
+#### Bangalore To Tumkur
 There are regular buses - every 10 to 20 minutes - from Bangalore to Tumkur. "Nonstop / Flyover" buses take about 1.30 to 2 hrs.
 
-**Tumkur to Durgadahalli**
+#### Tumkur to Durgadahalli
 The bus ride between Tumkur and Durgadahalli (Iruway Farm) takes about 30 mins. The private and government buses in Tumkur leave from different bus stands, located across the street from each other. In general, the private buses are more punctual.
 
-The following schedules are for weekdays. There are almost no buses on Sunday.
+There are almost no private buses on Sundays (government bus schedules may vary on Sundays).
 
 **Tumkur To Durgadahalli Weekday Bus Schedule** <br/>
 [*Private Bus Stand*](https://maps.app.goo.gl/3iy8Xq4Fy35wevNbA): 7:30 am, 3:30 pm, 7:00 pm, 8:00 pm.<br/>
 *Government Bus Stand*(towards the back end of top floor): 9:15 am, 3:15 pm. <br/>
-Ask the bus conductor to let you off at ***Halekote*** (one stop before Durgadahalli village)
+Ask the conductor to let you off at ***Halekote*** (one stop before Durgadahalli village)
 
 
 **Durgadahalli to Tumkur Weekday Bus Schedule**<br/>

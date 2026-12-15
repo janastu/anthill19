@@ -10,7 +10,7 @@ permalink: /travel/
 Directions to IruWay [http://j.mp/antz-farm](http://j.mp/antz-farm) 
 
 
-[Locations area on Open Street Map](https://www.openstreetmap.org/#map=16/13.3781/77.2024&layers=N)
+[Locations area on OpenStreetMap](https://www.openstreetmap.org/#map=16/13.3781/77.2024&layers=N)
 
 
 [IruWay Farm on Google Maps](https://goo.gl/maps/CWkXd6UGyJaC2PLBA) 

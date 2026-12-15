@@ -7,11 +7,10 @@ permalink: /travel/
 ### Drive 
 
 
-Directions to IruWay [http://j.mp/antz-farm](http://j.mp/antz-farm)
+Directions to IruWay [http://j.mp/antz-farm](http://j.mp/antz-farm) <br/>
+[Locations area on Open Street Map](https://www.openstreetmap.org/#map=16/13.3781/77.2024&layers=N)<br/>
+[IruWay Farm on Google Maps](https://goo.gl/maps/CWkXd6UGyJaC2PLBA) 
 
-[Coordinating location of IruWay Farm on Google Maps](https://goo.gl/maps/CWkXd6UGyJaC2PLBA) 
-
-[Locations area on Open Street Map](https://www.openstreetmap.org/#map=16/13.3781/77.2024&layers=N)
 
 
 ### Bus

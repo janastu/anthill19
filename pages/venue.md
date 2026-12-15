@@ -39,5 +39,5 @@ It gets cold at night, often below 15 degrees Celsius. There are no delivery app
 ### Main Locations of Anthilhacks sessions
 1. [Iruway](https://iruway.janastu.org), Halekote
 2. [CrafterSpace](https://crafts.janastu.org), Halekote/Durgadahalli
-3. Near Village Well, Durgadahalli
-4. Tamarind Grove, Thimmanayakanahalli
+3. Thimmanayakanahalli
+4. Near Village Well, Durgadahalli

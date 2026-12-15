@@ -19,10 +19,10 @@ The event will be distributed among Iruway Farm and the nearby villages – Hale
 Approaching Iruway Farm
 
 ![Gazebo](/assets/images/gazebo.jpeg)
-The Gazebo -- A space for gatherings, presentations and community events 
+Gazebo -- Space for gatherings, presentations and community events 
 
 ![Kitchen](/assets/images/CommunityKitchen.jpeg)
-The Community Kitchen
+Community Kitchen
 
 ![Jaaga and platform](/assets/images/platformandJaaga.jpeg)
 The red platform and (behind it) the Jaaga structure

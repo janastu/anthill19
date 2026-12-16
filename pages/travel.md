@@ -26,8 +26,8 @@ There are regular buses - every 10 to 20 minutes - from Bangalore to Tumkur. "No
 You could also take a train from Bangalore to Tumkur. The fare depends on the type of train:
 
 Passenger train -- Rs 20 per person, takes about 2 hours<br/>
-Mail/Express train -- about Rs 40, takes 1 to 1.5 hours<br/>
-Superfast train -- about Rs 60, takes 1 to 1.5 hours
+Mail/Express train -- about Rs 40, takes 1 hour to 1 hour 30 mins <br/>
+Superfast train -- about Rs 60, takes about 1 hour
 
 
 If you want a reserved seat in a non-AC compartment (2S or SL), the ticket costs Rs 100 to 180.

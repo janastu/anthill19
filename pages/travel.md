@@ -61,6 +61,6 @@ From Tumkur (Railway Station or Bus Stand), you can also book an auto or cab to 
 
 #### Alternative Bus Route from Bangalore
 
-You can also take any bus from Bangalore going to Pavgada and get off at Urdigere. From Urdigere, a local auto to Iruway Farm (ask for Halekote in Durgadahalli) costs about Rs 300.
+You can also take any bus from Bangalore going to Pavagada and get off at Urdigere. From Urdigere, a local auto to Iruway Farm (ask for Halekote in Durgadahalli) costs about Rs 300.
 
 Urdigere is closer to the farm than Tumkur, so it is also the better stop if someone from the farm is picking you up.

@@ -21,7 +21,7 @@ Directions to IruWay [http://j.mp/antz-farm](http://j.mp/antz-farm)
 
 #### Bangalore To Tumkur
 
-There are regular buses - every 10 to 20 minutes - from Bangalore to Tumkur. "Nonstop / Flyover" buses take about 1.30 to 2 hrs.
+There are regular buses - every 10 to 20 minutes - from Bangalore to Tumkur. "Nonstop / Flyover" buses take about 1.30 to 2 hrs and the fare is about Rs. 110.
 
 You could also take a train from Bangalore to Tumkur. The fare depends on the type of train:
 

@@ -41,7 +41,7 @@ If you plan to take a bus to Iruway Farm from Tumkur, keep in mind that the bus 
 The bus ride between Tumkur and Durgadahalli (Iruway Farm) takes about 30 mins. The private and government buses in Tumkur leave from different bus stands, located across the street from each other. In general, the private buses are more punctual. Ask the conductor to let you off at ***Halekote*** (one stop before Durgadahalli village).
 
 
-There are almost no private buses on Sundays (government bus schedules may vary on Sundays).
+The following schedule is for weekdays. There are almost no private buses on Sundays (government bus schedules may vary on Sundays).
 
 **Tumkur To Durgadahalli Weekday Bus Schedule** <br/>
 [*Private Bus Stand*](https://maps.app.goo.gl/3iy8Xq4Fy35wevNbA): 7:30 am, 3:30 pm, 7:00 pm, 8:00 pm.<br/>
@@ -53,7 +53,7 @@ There are almost no private buses on Sundays (government bus schedules may vary 
 *Government Buses*: 10:30 am, 5:00 pm, 6:45 pm. <br/>
 
 
-**Tumkur to Durgadahalli Weekday Bus Schedule**
+**Tumkur to Durgadahalli**
 
 | Bus | Departure times |
 |---|---|
@@ -62,7 +62,7 @@ There are almost no private buses on Sundays (government bus schedules may vary 
 
 Ask the conductor to let you off at **Halekote**, one stop before Durgadahalli village.
 
-**Durgadahalli to Tumkur Weekday Bus Schedule**
+**Durgadahalli to Tumkur**
 
 | Bus | Departure times |
 |---|---|

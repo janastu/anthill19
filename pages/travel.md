@@ -4,7 +4,7 @@ title: Getting to Anthillhacks
 permalink: /travel/
 ---
 
-## Drive 
+### Drive 
 
 
 Directions to IruWay [http://j.mp/antz-farm](http://j.mp/antz-farm) 
@@ -17,9 +17,9 @@ Directions to IruWay [http://j.mp/antz-farm](http://j.mp/antz-farm)
 
 
 
-## Buses and Trains
+### Buses and Trains
 
-### Bangalore To Tumkur
+#### Bangalore To Tumkur
 
 There are regular buses - every 10 to 20 minutes - from Bangalore to Tumkur. "Nonstop / Flyover" buses take about 1.30 to 2 hrs.
 
@@ -36,7 +36,7 @@ To check train times, use an app like "Where is my Train" or [this schedule on e
 If you plan to take a bus to Iruway Farm from Tumkur, keep in mind that the bus stand is about 1 km from the railway station. You can walk, or take an auto for about Rs 50 to 80 to the bus stand.
 
 
-### Tumkur to Durgadahalli
+#### Tumkur to Durgadahalli
 
 The bus ride between Tumkur and Durgadahalli (Iruway Farm) takes about 30 mins. The private and government buses in Tumkur leave from different bus stands, located across the street from each other. In general, the private buses are more punctual. Ask the conductor to let you off at ***Halekote*** (one stop before Durgadahalli village).
 
@@ -69,12 +69,12 @@ The following schedule is for weekdays. There are almost no private buses on Sun
 | Government buses | 10:30 am, 5:00 pm, 6:45 pm |
 
 
-#### Namma Yatri or Uber
+##### Namma Yatri or Uber
 
 From Tumkur (Railway Station or Bus Stand), you can also book an auto or cab to Iruway Farm on the Namma Yatri or Uber apps. It costs about Rs 300.
 
 
-### Alternative Bus Route from Bangalore
+#### Alternative Bus Route from Bangalore
 
 You can also take any bus from Bangalore going to Pavgada and get off at Urdigere. From Urdigere, a local auto to Iruway Farm (ask for Halekote in Durgadahalli) costs about Rs 300.
 

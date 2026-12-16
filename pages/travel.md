@@ -60,7 +60,6 @@ The following schedule is for weekdays. There are almost no private buses on Sun
 | [Private bus stand](https://maps.app.goo.gl/3iy8Xq4Fy35wevNbA) | 7:30 am, 3:30 pm, 7:00 pm, 8:00 pm |
 | [Government bus stand](https://maps.app.goo.gl/MZfRfethXpobekQY7) (towards the back end of the top floor) | 9:15 am, 3:15 pm |
 
-Ask the conductor to let you off at **Halekote**, one stop before Durgadahalli village.
 
 **Durgadahalli to Tumkur**
 

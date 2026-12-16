@@ -54,7 +54,7 @@ The following schedule is for weekdays. There are almost no private buses on Sun
 *Government Buses*: 10:30 am, 5:00 pm, 6:45 pm. <br/>
 
 
-##### Namma Yatri or Uber
+#### Namma Yatri or Uber
 
 From Tumkur (Railway Station or Bus Stand), you can also book an auto or cab to Iruway Farm on the Namma Yatri or Uber apps. It costs about Rs 300.
 

@@ -33,7 +33,7 @@ If you want a reserved seat in a non-AC compartment (2S or SL), the ticket costs
 
 To check train times, use an app like "Where is my Train" or [this schedule on erail.in](https://erail.in/trains/ksr-bengaluru-SBC/tumkur-TK).
 
-If you plan to take a bus to Iruway Farm from Tumkur, keep in mind that the bus stand is about 1 km from the railway station. You can walk, or take an auto for about Rs 50 to 80 to the bus stand.
+From Tumkur, if you plan to take a bus to Iruway Farm, keep in mind that the Tumkur bus stand is about 1 km from the railway station. You can walk, or take an auto for about Rs 50 to 80 to the bus stand.
 
 
 #### Tumkur to Durgadahalli

@@ -26,3 +26,4 @@ You are also welcome to cook your own food in groups and share it with others. B
 + Power banks and flashlights (if you have) are useful too.
 + Cash (a few shops accept UPI, but your mobile service provider may not provide connectivity in the area)
 + A water bottle
++ Mosquito repellent 

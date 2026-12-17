@@ -13,7 +13,7 @@ Write to us of your specific needs.
 
 Local vegetarian food will be served every day. On some days, there will also be non-vegetarian options. 
 
-If you have specific dietary needs, let us know and we will try to cater to them.
+If you have specific dietary needs, let us know and we will try to accomodate them.
 
 You are also welcome to cook your own food in groups and share it with others. Bring your own groceries if necessary, as options in the area are limited. There are a few small shops with basic groceries, but no delivery apps or services.
 
@@ -22,6 +22,7 @@ You are also welcome to cook your own food in groups and share it with others. B
 + Warm Clothes
 + Blanket, bed sheet or sleeping bag as necessary. We will provide participants with one blanket each. Since it can be cold at night, some people might need an additional blanket or sleeping bag.
 + Medicines and toileteries
-+ Chargers
-+ Cash (a few shops accept UPI, but your mobile service provider may not have connectivity in the area)
++ Chargers.
++ Power banks and flashlights (if you have) are useful too.
++ Cash (a few shops accept UPI, but your mobile service provider may not provide connectivity in the area)
 + A water bottle
